@@ -1,83 +1,37 @@
-<div align="center">
+# Tink the Maker
 
-# ⚔️ Tink the Maker
+I build AI tools that do real work and get tested like any other software. By day I'm an IT technician on a retail service desk, so most of what I build starts with a problem I've watched people fight with.
 
-*Security tools forged in code. Detections written like spells. Interfaces built like artifacts.*
+My background is security (B.S. in Cybersecurity & Information Assurance, CompTIA CySA+ and PenTest+), and it shows in how I build with models: the model can suggest, but a deterministic check decides what's true.
 
-[![Go](https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go)](https://go.dev)
-[![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python)](https://python.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?logo=typescript)](https://typescriptlang.org)
+## What I'm building
 
-</div>
+**ChamberBreaker** · TypeScript · private for now
+Security testing for AI apps and agents. It profiles a target, plans a bounded test campaign, confirms a finding only when it reproduces from a clean session, and turns each confirmed finding into a regression test. Humans set the scope and the spend budget, never the model.
 
----
+**helpdesk-triage-bench** · Python · private for now
+How well do keyword rules, embedding search, a small model and a frontier model triage IT helpdesk tickets, and what does each one cost per 1,000 tickets? Every ticket is synthetic. Results are coming once the labeled set is done.
 
-## 🏰 The Arsenal
+**SnailBrief** · C# / .NET · private work tool
+Reads a service desk inbox each morning, matches each email thread to its ticket with a deterministic pre-match plus an LLM pass, and writes a brief of what needs action. It's read-only on purpose: it never sends mail or touches a ticket.
 
-A pipeline of security tools, each crafted for a specific purpose:
+**Daemonbane** · private
+A test bed for vision models driving a browser in difficult environments.
 
-```
-┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
-│  SepulchrynScan │ ──► │   Detectsmith   │ ──► │  CyberToolbox   │
-│  (Find Threats) │     │ (Write Rules)   │     │  (Audit & Fix)  │
-└─────────────────┘     └─────────────────┘     └─────────────────┘
-        │                        │                      │
-        ▼                        ▼                      ▼
-   Network vuln scan      Sigma-style detections    Security.txt auditor
-   Service fingerprint     ATT&CK coverage maps     Methodology guides
-   CVE correlation         Regression test suite    Tool inventory
-```
+**[Shipnote](https://github.com/tinkthemaker/shipnote)** · TypeScript
+Self-hosted changelog in one Docker container, with an MCP server so coding agents can draft entries.
 
-### 🔮 SepulchrynScan
-Network vulnerability scanner with service fingerprinting and CVE correlation.
-- **Stack:** Python, asyncio, NVD API
-- **Repo:** [`tinkthemaker/SepulchrynScan`](https://github.com/tinkthemaker/SepulchrynScan)
+**[Screech](https://github.com/tinkthemaker/screech)** · Go
+A terminal radio that learns your taste from two keys, skip and love, using a Thompson sampling bandit. No accounts, no cloud.
 
-### ⚒️ Detectsmith
-Detection-as-code workbench for Sigma-style rule linting, regression testing, ATT&CK coverage analysis, and analyst documentation generation.
-- **Stack:** Python, Charm Bubble Tea TUI
-- **Repo:** [`tinkthemaker/detectsmith`](https://github.com/tinkthemaker/detectsmith)
-- **Features:** Regex modifiers, CIDR matching, OR conditions, gap analysis, backlog generation
+## How I work
 
-### 🛡️ CyberToolbox
-Web-based security toolkit for auditing and hardening.
-- **Stack:** Next.js 15, TypeScript, Tailwind
-- **Repo:** [`tinkthemaker/CyberToolbox`](https://github.com/tinkthemaker/CyberToolbox)
-- **Features:** Security.txt auditor, methodology guides, SSRF-protected scanning
+Spec first, with coding agents. I write the spec and the acceptance tests, agents do a lot of the typing, and I review and verify the result. Most of my repos carry an AGENTS.md or CLAUDE.md for that reason.
 
-### 🔒 Locket
-Tiny encrypted key vault TUI — secrets managed through the terminal.
-- **Stack:** Go, Charm (Bubble Tea v2, Bubbles v2, Lipgloss v2), age encryption
-- **Repo:** [`tinkthemaker/locket`](https://github.com/tinkthemaker/locket)
+## Earlier security tools
 
-### 📝 Shipnote
-Self-hosted changelog tool. One Docker container, one SQLite file.
-- **Stack:** TypeScript, Docker
-- **Repo:** [`tinkthemaker/shipnote`](https://github.com/tinkthemaker/shipnote)
+[SepulchrynScan](https://github.com/tinkthemaker/SepulchrynScan) (network vuln scanning with CVE correlation), [Detectsmith](https://github.com/tinkthemaker/detectsmith) (detection-as-code for Sigma-style rules), [CyberToolbox](https://github.com/tinkthemaker/CyberToolbox) and [Locket](https://github.com/tinkthemaker/locket).
 
-### 🧼 Cleanpaste
-System-level clipboard sanitizer that strips PII and secrets before paste.
-- **Stack:** Cross-platform, open-source
-- **Repo:** [`tinkthemaker/cleanpaste`](https://github.com/tinkthemaker/cleanpaste)
+## Elsewhere
 
----
-
-## 🎨 The Aesthetic
-
-I write about tech through a sword-and-sorcery lens. No metaphors — just direct sentences where silicon is steel, algorithms are spells, and CVEs are curses.
-
-→ **Threads:** [@tinkthemaker](https://threads.net/@tinkthemaker)
-
----
-
-## 📊 Stats
-
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tinkthemaker&layout=compact&theme=dark&hide_border=true)
-
-</div>
-
----
-
-*"Every tool is a weapon if you hold it right."*
+[tinksoft.com](https://tinksoft.com) · [Threads](https://threads.net/@tinkthemaker)
